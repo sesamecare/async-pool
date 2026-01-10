@@ -4,6 +4,7 @@
   "description": "A utility function for processing items from an (async) generator with a configurable concurrency limit.",
   "main": "build/index.js",
   "types": "build/index.d.ts",
+  "type": "module",
   "author": "Developers <developers@sesamecare.com>",
   "license": "UNLICENSED",
   "packageManager": "yarn@3.8.5",
