@@ -38,7 +38,18 @@
           "publishCmd": "yarn dlx pinst --disable"
         }
       ],
-      "@semantic-release/npm",
+      [
+        "@semantic-release/npm",
+        {
+          "npmPublish": false
+        }
+      ],
+      [
+        "@semantic-release/exec",
+        {
+          "publishCmd": "npm publish --provenance --access public --tag latest --registry https://registry.npmjs.org/"
+        }
+      ],
       "@semantic-release/github"
     ]
   },
